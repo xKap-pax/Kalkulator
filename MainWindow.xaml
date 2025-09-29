@@ -1,0 +1,72 @@
+﻿<Window x:Class="WpfApp1.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1"
+        mc:Ignorable="d"
+          Title="Kalklulator naukowy" Height="500" Width="600">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        
+        <TextBox x:Name="Display" FontSize="28" HorizontalAlignment="Stretch" VerticalAlignment="Center" TextAlignment="Right" IsReadOnly="True" Margin="0,0,0,10" Grid.Row="0"/>
+
+        <Grid Grid.Row="1">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <Button Grid.Row="0" Grid.Column="0" Content="2^nd" Click="Button_Click"/>
+            <Button Grid.Row="0" Grid.Column="1" Content="PI" Click="Button_Click"/>
+            <Button Grid.Row="0" Grid.Column="2" Content="e" Click="Button_Click"/>
+            <Button Grid.Row="0" Grid.Column="3" Content="C"/>
+            <Button Grid.Row="0" Grid.Column="4" Content="Usun"/>
+            <Button Grid.Row="1" Grid.Column="0" Content="x^2" Click="Button_Click"/>
+            <Button Grid.Row="1" Grid.Column="1" Content="1/x" Click="Button_Click"/>
+            <Button Grid.Row="1" Grid.Column="2" Content="|x|" Click="Button_Click"/>
+            <Button Grid.Row="1" Grid.Column="3" Content="exp" Click="Button_Click"/>
+            <Button Grid.Row="1" Grid.Column="4" Content="mod" Click="Button_Click"/>
+            <Button Grid.Row="2" Grid.Column="0" Content="pierwiastek(x)" Click="Button_Click"/>
+            <Button Grid.Row="2" Grid.Column="1" Content="(" Click="Button_Click"/>
+            <Button Grid.Row="2" Grid.Column="2" Content=")" Click="Button_Click"/>
+            <Button Grid.Row="2" Grid.Column="3" Content="n!" Click="Button_Click"/>
+            <Button Grid.Row="2" Grid.Column="4" Content="÷" Click="Button_Click"/>
+            <Button Grid.Row="3" Grid.Column="0" Content="x^y" Click="Button_Click"/>
+            <Button Grid.Row="3" Grid.Column="1" Content="7" Click="Button_Click"/>
+            <Button Grid.Row="3" Grid.Column="2" Content="8" Click="Button_Click"/>
+            <Button Grid.Row="3" Grid.Column="3" Content="9" Click="Button_Click"/>
+            <Button Grid.Row="3" Grid.Column="4" Content="×" Click="Button_Click"/>
+            <Button Grid.Row="4" Grid.Column="0" Content="10ˣ" Click="Button_Click"/>
+            <Button Grid.Row="4" Grid.Column="1" Content="4" Click="Button_Click"/>
+            <Button Grid.Row="4" Grid.Column="2" Content="5" Click="Button_Click"/>
+            <Button Grid.Row="4" Grid.Column="3" Content="6" Click="Button_Click"/>
+            <Button Grid.Row="4" Grid.Column="4" Content="−" Click="Button_Click"/>
+            <Button Grid.Row="5" Grid.Column="0" Content="log" Click="Button_Click"/>
+            <Button Grid.Row="5" Grid.Column="1" Content="1" Click="Button_Click"/>
+            <Button Grid.Row="5" Grid.Column="2" Content="2" Click="Button_Click"/>
+            <Button Grid.Row="5" Grid.Column="3" Content="3" Click="Button_Click"/>
+            <Button Grid.Row="5" Grid.Column="4" Content="+" Click="Button_Click"/>
+            <Button Grid.Row="6" Grid.Column="0" Content="ln"/>
+            <Button Grid.Row="6" Grid.Column="1" Content="+/-"/>
+            <Button Grid.Row="6" Grid.Column="2" Content="0" Click="Button_Click"/>
+            <Button Grid.Row="6" Grid.Column="3" Content="," Click="Button_Click"/>
+            <Button Grid.Row="6" Grid.Column="4" Content="="  Background="LightBlue" Foreground="Black"/>
+        </Grid>
+    </Grid>
+</Window>
